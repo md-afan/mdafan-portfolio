@@ -1,0 +1,341 @@
+<!doctype html>
+<html lang="en" data-design="studio" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>MD AFAN | Full-Stack Developer &amp; Backend Engineering</title>
+  <meta name="description" content="Explore MD Afan’s work in full-stack development, REST APIs and AI-powered learning tools, his FlyRank AI internship and his software projects.">
+  <meta name="theme-color" content="#fcfaf5">
+  <meta property="og:title" content="MD AFAN | Full-Stack Developer">
+  <meta property="og:description" content="Backend engineering, REST APIs and practical web applications. Explore my projects and experience.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/a.jpg">
+  <meta property="og:image:alt" content="MD Afan by the water">
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/inter.woff2" as="font" type="font/woff2" crossorigin>
+  <script>
+    // Change the fallback here to choose the default layout for new visitors.
+    const defaultDesign = "studio";
+    const designModes = { studio: "light", terminal: "dark", bento: "light", orbit: "dark" };
+    function readPreference(key) {
+      try { return localStorage.getItem("mdafan-v2-" + key); } catch { return null; }
+    }
+    function initialMode(design) {
+      const mode = readPreference(design);
+      return ["light","dark"].includes(mode) ? mode : designModes[design];
+    }
+    const selected = readPreference("design");
+    const initialDesign = Object.keys(designModes).includes(selected) ? selected : defaultDesign;
+    document.documentElement.dataset.design = initialDesign;
+    document.documentElement.dataset.theme = initialMode(initialDesign);
+  </script>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="mediaqueries.css">
+  <link rel="stylesheet" href="designs.css">
+  <script type="application/ld+json">
+    {"@context":"https://schema.org","@type":"Person","name":"MD AFAN","jobTitle":"Full-Stack Developer",
+     "email":"mdafan00094@gmail.com","address":{"@type":"PostalAddress","addressCountry":"IN"},
+     "alumniOf":{"@type":"CollegeOrUniversity","name":"Maulana Azad National Urdu University Polytechnic, Hyderabad"},
+     "knowsAbout":["Backend development","REST APIs","Node.js","Express.js","Firebase"],
+     "sameAs":["https://github.com/md-afan","https://www.linkedin.com/in/md-afan-43a0a5287/"]}
+  </script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <svg id="icons" aria-hidden="true" width="0" height="0" style="position:absolute"></svg>
+  <script src="assets/icons.js"></script>
+  <header class="masthead">
+    <div class="wrap bar">
+      <a class="logo" href="#home" aria-label="MD Afan home"><img width="40" height="31" src="assets/mark.svg" alt=""><svg viewBox="0 0 100 100" aria-hidden="true" class="sunprint" fill="currentColor"><rect x="43" y="1" width="14" height="98" transform="rotate(0.0 50 50)"/><rect x="43" y="1" width="14" height="98" transform="rotate(30.0 50 50)"/><rect x="43" y="1" width="14" height="98" transform="rotate(60.0 50 50)"/><rect x="43" y="1" width="14" height="98" transform="rotate(90.0 50 50)"/><rect x="43" y="1" width="14" height="98" transform="rotate(120.0 50 50)"/><rect x="43" y="1" width="14" height="98" transform="rotate(150.0 50 50)"/></svg><span class="term-logo" aria-hidden="true">&gt;_</span><svg class="tile-logo" aria-hidden="true" viewBox="0 0 40 40" fill="currentColor"><path d="M4 19C4 10 10 4 19 4v15zm17-15c9 0 15 6 15 15H21zM4 21h15v15C10 36 4 30 4 21zm17 0h15c0 9-6 15-15 15z"/></svg><span class="wordmark">MD AFAN</span></a>
+      <div class="controls">
+        <div class="style-picker">
+          <button id="design-button" type="button" aria-expanded="false" aria-controls="design-list" aria-label="Change design">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="7" height="10" rx="1.6"/><rect x="14" y="3" width="7" height="6" rx="1.6"/><rect x="3" y="17" width="7" height="4" rx="1.6"/><rect x="14" y="13" width="7" height="8" rx="1.6"/></svg>
+            <span>Design</span><svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="m3 6 5 5 5-5"/></svg>
+          </button>
+          <div id="design-list" role="group" aria-label="Choose a design" hidden>
+            <button type="button" data-choice="studio" aria-pressed="false">
+              <span class="swatch studio" aria-hidden="true"></span>
+              <span><strong>Studio</strong><small>Editorial · Serif</small></span><svg class="icon i-check" aria-hidden="true"><use href="#i-check"></use></svg>
+            </button>
+            <button type="button" data-choice="terminal" aria-pressed="false">
+              <span class="swatch terminal" aria-hidden="true"></span>
+              <span><strong>Terminal</strong><small>Code · Monospace</small></span><svg class="icon i-check" aria-hidden="true"><use href="#i-check"></use></svg>
+            </button>
+            <button type="button" data-choice="bento" aria-pressed="false">
+              <span class="swatch bento" aria-hidden="true"></span>
+              <span><strong>Bento</strong><small>Tiles · Colour</small></span><svg class="icon i-check" aria-hidden="true"><use href="#i-check"></use></svg>
+            </button>
+            <button type="button" data-choice="orbit" aria-pressed="false">
+              <span class="swatch orbit" aria-hidden="true"></span>
+              <span><strong>Orbit</strong><small>Classic · Blue</small></span><svg class="icon i-check" aria-hidden="true"><use href="#i-check"></use></svg>
+            </button>
+          </div>
+        </div>
+        <button class="icon-btn" id="theme" aria-label="Switch to light theme"><svg class="icon i-sun" aria-hidden="true"><use href="#i-sun"></use></svg><svg class="icon i-moon" aria-hidden="true"><use href="#i-moon"></use></svg></button>
+        <button class="icon-btn" id="menu" aria-label="Toggle navigation" aria-expanded="false" aria-controls="navigation"><svg class="icon i-menu" aria-hidden="true"><use href="#i-menu"></use></svg><svg class="icon i-close" aria-hidden="true"><use href="#i-close"></use></svg></button>
+      </div>
+      <nav aria-label="Main" id="navigation">
+        <a href="#home" aria-current="location">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#education">Education</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+    <div id="progress" aria-hidden="true"></div>
+  </header>
+
+  <main id="main">
+    <section id="home" aria-labelledby="name">
+      <div class="wrap hero">
+        <div class="intro">
+          <div class="bento-copy">
+          <p class="availability"><span></span>Open to Internship Opportunities</p>
+          <p class="greeting"><span class="d-term" aria-hidden="true">&gt; </span>Hello, I’m</p>
+          <h1 id="name">MD <em>AFAN</em><span>.</span></h1>
+          <p class="role">Full-Stack Developer</p>
+          <p class="focus">Focused on Backend Engineering</p>
+          <p class="summary">I build web applications, REST APIs and database-driven systems that solve practical problems. I enjoy working with Node.js, Express.js, Firebase and modern web technologies.</p>
+          <div class="actions">
+            <a class="button primary" href="#projects"><svg class="icon i-folder" aria-hidden="true"><use href="#i-folder"></use></svg>View Projects</a>
+            <a class="button secondary" href="#contact"><svg class="icon i-mail" aria-hidden="true"><use href="#i-mail"></use></svg>Contact Me</a>
+          </div>
+          <div class="bento-sticker" aria-hidden="true">
+            <svg viewBox="0 0 94 92" fill="none" stroke="currentColor" stroke-width="8.5" stroke-linecap="round"><path d="M47 10v72M11 46h72M22 21l50 50M22 71l50-50"/></svg>
+          </div>
+          </div>
+          <div class="socials">
+            <a href="https://github.com/md-afan" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile"><svg class="icon i-github" aria-hidden="true"><use href="#i-github"></use></svg><span class="social-title">GitHub</span></a>
+            <a href="https://www.linkedin.com/in/md-afan-43a0a5287/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile"><svg class="icon i-linkedin" aria-hidden="true"><use href="#i-linkedin"></use></svg><span class="social-title">LinkedIn</span></a>
+            <span class="separator"></span>
+            <a class="resume" href="assets/MD_AFAN.pdf" download="MD-Afan-Resume.pdf"><svg class="icon i-download" aria-hidden="true"><use href="#i-download"></use></svg>Download Resume</a>
+          </div>
+        </div>
+
+        <div class="visual">
+          <div class="studio-art" aria-hidden="true">
+            <div class="rays"><svg viewBox="0 0 100 100" aria-hidden="true" class="sunprint" fill="currentColor"><rect x="46.9" y="1" width="6.2" height="98" transform="rotate(0.0 50 50)"/><rect x="46.9" y="1" width="6.2" height="98" transform="rotate(15.0 50 50)"/><rect x="46.9" y="1" width="6.2" height="98" transform="rotate(30.0 50 50)"/><rect x="46.9" y="1" width="6.2" height="98" transform="rotate(45.0 50 50)"/><rect x="46.9" y="1" width="6.2" height="98" transform="rotate(60.0 50 50)"/><rect x="46.9" y="1" width="6.2" height="98" transform="rotate(75.0 50 50)"/><rect x="46.9" y="1" width="6.2" height="98" transform="rotate(90.0 50 50)"/><rect x="46.9" y="1" width="6.2" height="98" transform="rotate(105.0 50 50)"/><rect x="46.9" y="1" width="6.2" height="98" transform="rotate(120.0 50 50)"/><rect x="46.9" y="1" width="6.2" height="98" transform="rotate(135.0 50 50)"/><rect x="46.9" y="1" width="6.2" height="98" transform="rotate(150.0 50 50)"/><rect x="46.9" y="1" width="6.2" height="98" transform="rotate(165.0 50 50)"/></svg></div>
+            <div class="echo"></div>
+          </div>
+          <div class="editor-top" aria-hidden="true"><i></i><i></i><i></i><span>profile.js</span></div>
+          <div class="orbit">
+            <svg class="tracks" viewBox="0 0 540 540" aria-hidden="true" fill="none">
+              <defs>
+                <linearGradient id="track" x1="0" y1="0" x2="1" y2="0.2">
+                  <stop stop-color="#448eff"/><stop offset="1" stop-color="#9c6bff"/>
+                </linearGradient>
+              </defs>
+              <g stroke="url(#track)">
+                <circle cx="270" cy="270" r="247" opacity=".36"/>
+                <circle cx="270" cy="270" r="220" opacity=".5" stroke-dasharray="3 7"/>
+              </g>
+              <g fill="#68adff"><circle cx="23" cy="270" r="4.3"/><circle cx="231" cy="26" r="4"/><circle cx="180" cy="471" r="3"/></g>
+              <g fill="#a17aff"><circle cx="511" cy="324" r="4.5"/><circle cx="322" cy="512" r="4.3"/><circle cx="383" cy="81" r="3"/></g>
+            </svg>
+            <div class="portrait">
+              <div><img src="assets/a.jpg" alt="MD Afan wearing a beige blazer beside a lake" width="535" height="535" fetchpriority="high"></div>
+            </div>
+            <div class="satellite node" aria-hidden="true"><svg class="icon i-nodedotjs" aria-hidden="true"><use href="#i-nodedotjs"></use></svg></div>
+            <div class="satellite react" aria-hidden="true"><svg class="icon i-react" aria-hidden="true"><use href="#i-react"></use></svg></div>
+            <div class="satellite database" aria-hidden="true"><svg class="icon i-db" aria-hidden="true"><use href="#i-db"></use></svg></div>
+            <div class="satellite flame" aria-hidden="true">
+              <svg viewBox="0 0 32 36" fill="none">
+                <path fill="#ffb323" d="M2 28 6 2c.2-1 1.2-1.2 1.7-.3L20 24Z"/>
+                <path fill="#ff8b1d" d="m2 28 13-23q.9-1.4 1.7 0L26 23Z"/>
+                <path fill="#ffd34b" d="M2 28 26 5q1.2-1.2 1.5.4L30 28l-13 7a2 2 0 0 1-2 0Z"/>
+                <path fill="#ffa324" d="m2 28 15 7 13-7Z"/>
+              </svg>
+            </div>
+          </div>
+          <div class="editor-code" aria-hidden="true">
+            <code><b>const</b> afan = {</code>
+            <code>  role: <i>'Full-Stack Developer'</i>,</code>
+            <code>  focus: <i>'Backend'</i>,</code>
+            <code>  stack: [<i>'Node.js'</i>, <i>'Express'</i>],</code>
+            <code>  location: <i>'India'</i></code>
+            <code>};</code>
+          </div>
+          <div class="editor-status" aria-hidden="true"><svg class="icon i-git" aria-hidden="true"><use href="#i-git"></use></svg>main<span>JavaScript</span></div>
+          <span class="photo-location"><svg class="icon i-pin" aria-hidden="true"><use href="#i-pin"></use></svg>India</span>
+        </div>
+      </div>
+      <div class="tech-line" role="group" aria-label="Selected technologies">
+        <div class="wrap">
+          <span><svg class="icon i-nodedotjs" aria-hidden="true"><use href="#i-nodedotjs"></use></svg>Node.js</span>
+          <span><svg class="icon i-react" aria-hidden="true"><use href="#i-react"></use></svg>React</span>
+          <span><svg class="icon i-javascript" aria-hidden="true"><use href="#i-javascript"></use></svg>JavaScript</span>
+          <span><svg class="icon I-brand-db" aria-hidden="true"><use href="#i-db"></use></svg>SQL</span>          <span><svg class="icon i-python" aria-hidden="true"><use href="#i-python"></use></svg>Python</span>
+          <span><svg class="icon i-git" aria-hidden="true"><use href="#i-git"></use></svg>Git</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="band" aria-labelledby="about-title">
+      <div class="wrap about-grid reveal">
+        <div class="about-photo">
+          <img src="assets/r.jpg" width="432" height="647" loading="lazy" alt="MD Afan standing at a lakeside railing">
+        </div>
+        <div>
+          <h2 id="about-title">About Me</h2>
+          <p>I’m a B.Tech Computer Science and Engineering student at Mewar University in Rajasthan. I earned a diploma in Information Technology in Hyderabad and now spend much of my time learning how applications store and retrieve data.</p>
+          <p>Today I focus on what happens after a user clicks a button. In QuizGen AI, that means taking a study document and turning it into a quiz. At FlyRank AI, I worked on REST APIs, authentication and tracking background jobs.</p>
+          <p>I’m working toward a software engineering role where I can keep improving how I design APIs and manage databases.</p>
+          <div class="facts"><span><svg class="icon i-pin" aria-hidden="true"><use href="#i-pin"></use></svg>India</span><span><svg class="icon i-code" aria-hidden="true"><use href="#i-code"></use></svg>Backend development</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap block" id="skills" aria-labelledby="skills-title">
+      <h2 id="skills-title">Technical Skills</h2>
+      <div class="skills-grid reveal">
+        <article class="skill-card">
+          <h3><svg class="icon" aria-hidden="true"><use href="#i-code"></use></svg> Programming languages</h3>
+          <ul>
+            <li><svg class="icon brand-c" aria-hidden="true"><use href="#i-c"></use></svg>C</li>
+            <!-- <li><svg class="icon brand-cplusplus" aria-hidden="true"><use href="#i-cplusplus"></use></svg>C++</li>
+            <li><svg class="icon brand-openjdk" aria-hidden="true"><use href="#i-openjdk"></use></svg>Java</li> -->
+            <li><svg class="icon brand-python" aria-hidden="true"><use href="#i-python"></use></svg>Python</li>
+            <li><svg class="icon brand-javascript" aria-hidden="true"><use href="#i-javascript"></use></svg>JavaScript</li>
+          </ul>
+        </article>
+        <article class="skill-card">
+          <h3><svg class="icon" aria-hidden="true"><use href="#i-browser"></use></svg> Frontend</h3>
+          <ul>
+            <li><svg class="icon brand-html5" aria-hidden="true"><use href="#i-html5"></use></svg>HTML5</li>
+            <li><svg class="icon brand-css" aria-hidden="true"><use href="#i-css"></use></svg>CSS3</li>
+            <li><svg class="icon brand-javascript" aria-hidden="true"><use href="#i-javascript"></use></svg>JavaScript</li>
+            <li><svg class="icon brand-react" aria-hidden="true"><use href="#i-react"></use></svg>React.js</li>
+            <!-- <li><svg class="icon brand-bootstrap" aria-hidden="true"><use href="#i-bootstrap"></use></svg>Bootstrap</li> -->
+            <li><svg class="icon brand-tailwindcss" aria-hidden="true"><use href="#i-tailwindcss"></use></svg>Tailwind CSS</li>
+            <!-- <li><svg class="icon brand-sass" aria-hidden="true"><use href="#i-sass"></use></svg>SCSS</li> -->
+          </ul>
+        </article>
+        <article class="skill-card">
+          <h3><svg class="icon" aria-hidden="true"><use href="#i-server"></use></svg> Backend</h3>
+          <ul>
+            <li><svg class="icon brand-nodedotjs" aria-hidden="true"><use href="#i-nodedotjs"></use></svg>Node.js</li>
+            <li><svg class="icon brand-express" aria-hidden="true"><use href="#i-express"></use></svg>Express.js</li>
+            <li><svg class="icon brand-globe" aria-hidden="true"><use href="#i-globe"></use></svg>REST APIs</li>
+            <li><svg class="icon brand-supabase" aria-hidden="true"><use href="#i-supabase"></use></svg>Supabase</li>         
+           </ul>
+        </article>
+        <article class="skill-card">
+          <h3><svg class="icon" aria-hidden="true"><use href="#i-db"></use></svg> Databases</h3>
+          <ul>
+            <li><svg class="icon brand-mongodb" aria-hidden="true"><use href="#i-mongodb"></use></svg>MongoDB</li>
+            <li><svg class="icon brand-firebase" aria-hidden="true"><use href="#i-firebase"></use></svg>Firebase</li>
+            <li><svg class="icon brand-db" aria-hidden="true"><use href="#i-db"></use></svg>SQL</li>
+          </ul>
+        </article>
+        <article class="skill-card">
+          <h3><svg class="icon" aria-hidden="true"><use href="#i-mobile"></use></svg> Mobile development</h3>
+          <ul>
+            <li><svg class="icon brand-flutter" aria-hidden="true"><use href="#i-flutter"></use></svg>Flutter</li>
+            <li><svg class="icon brand-dart" aria-hidden="true"><use href="#i-dart"></use></svg>Dart</li>
+          </ul>
+        </article>
+        <article class="skill-card">
+          <h3><svg class="icon" aria-hidden="true"><use href="#i-terminal"></use></svg> Tools & platforms</h3>
+          <ul>
+            <li><svg class="icon brand-git" aria-hidden="true"><use href="#i-git"></use></svg>Git</li>
+            <li><svg class="icon brand-github" aria-hidden="true"><use href="#i-github"></use></svg>GitHub</li>
+            <li><svg class="icon brand-vscode" aria-hidden="true"><use href="#i-vscode"></use></svg>VS Code</li>
+            <li><svg class="icon brand-androidstudio" aria-hidden="true"><use href="#i-androidstudio"></use></svg>Android Studio</li>
+            <li><svg class="icon brand-netlify" aria-hidden="true"><use href="#i-netlify"></use></svg>Netlify</li>
+            <li><svg class="icon brand-vercel" aria-hidden="true"><use href="#i-vercel"></use></svg>Vercel</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section id="experience" class="band" aria-labelledby="experience-title">
+      <div class="wrap split reveal">
+        <h2 id="experience-title">Experience</h2>
+        <ol class="timeline">
+          <li>
+            <span class="milestone"><svg class="icon i-brief" aria-hidden="true"><use href="#i-brief"></use></svg></span>
+            <p class="meta">Jul – Sep 2026 <span>Remote</span></p>
+            <h3>Backend AI Engineering Intern</h3>
+            <p class="org">FlyRank AI</p>
+            <ul class="bullets">
+              <li>Built REST APIs, connected databases and handled authentication and error responses.</li>
+              <li>Integrated AI APIs and used Inngest to run background jobs and track their status.</li>
+              <li>Completed 19 assignments and three capstone projects during the internship.</li>
+            </ul>
+            <ul class="tags" aria-label="Technologies"><li>Node.js</li><li>Express.js</li><li>PostgreSQL</li><li>Gemini API</li><li>Inngest</li></ul>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="wrap block" id="projects" aria-labelledby="projects-title">
+      <h2 id="projects-title">Featured Projects</h2>
+      <div id="filters" aria-label="Filter projects" role="group" hidden></div>
+      <div class="project-grid reveal" id="cards"></div>
+      <noscript>Explore my <a href="https://github.com/md-afan">projects on GitHub</a>.</noscript>
+    </section>
+
+    <section id="education" class="band" aria-labelledby="education-title">
+      <div class="wrap split reveal">
+        <h2 id="education-title">Education</h2>
+        <ol class="timeline">
+          <li>
+            <span class="milestone"><svg class="icon i-cap" aria-hidden="true"><use href="#i-cap"></use></svg></span>
+            <p class="meta">2025 – 2028 <span>In progress</span></p>
+            <h3>B.Tech in Computer Science and Engineering</h3>
+            <p>Mewar University, Rajasthan</p>
+          </li>
+          <li>
+            <span class="milestone"><svg class="icon i-cap" aria-hidden="true"><use href="#i-cap"></use></svg></span>
+            <p class="meta">2022 – 2025 <span>75%</span></p>
+            <h3>Diploma in Information Technology</h3>
+            <p>Maulana Azad National Urdu University Polytechnic, Hyderabad</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section id="contact" class="wrap block contact-grid" aria-labelledby="contact-title">
+      <div class="reveal">
+        <h2 id="contact-title">Get in Touch</h2>
+        <p>Have a backend internship, a freelance project or an idea for a web application? I’d love to hear about it.</p>
+        <div class="contact-links">
+          <div class="email-row">
+            <a href="mailto:mdafan00094@gmail.com"><svg class="icon i-mail" aria-hidden="true"><use href="#i-mail"></use></svg>mdafan00094@gmail.com</a>
+            <button class="icon-btn" type="button" id="copy" aria-label="Copy email address" title="Copy email address"><svg class="icon i-copy" aria-hidden="true"><use href="#i-copy"></use></svg></button>
+          </div>
+          <span role="status" id="copy-message"></span>
+          <a href="https://github.com/md-afan" target="_blank" rel="noopener noreferrer"><svg class="icon i-github" aria-hidden="true"><use href="#i-github"></use></svg>GitHub</a>
+          <a href="https://www.linkedin.com/in/md-afan-43a0a5287/" target="_blank" rel="noopener noreferrer"><svg class="icon i-linkedin" aria-hidden="true"><use href="#i-linkedin"></use></svg>LinkedIn</a>
+        </div>
+      </div>
+      <form id="message-form" action="https://formspree.io/f/xkgodllq" method="post">
+        <div class="fields">
+          <label>Name<input name="name" autocomplete="name" required maxlength="90"></label>
+          <label>Email<input name="email" type="email" autocomplete="email" required maxlength="254"></label>
+        </div>
+        <label>Subject <span>(optional)</span><input name="subject" maxlength="140"></label>
+        <label>Message<textarea name="message" rows="5" required maxlength="4000"></textarea></label>
+        <button class="button primary" type="submit"><svg class="icon i-send" aria-hidden="true"><use href="#i-send"></use></svg><span>Send Message</span></button>
+        <p id="response" role="status" aria-live="polite" aria-atomic="true"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <small>© <span id="year"></span> MD AFAN. All rights reserved.</small>
+      <a href="#home">Back to top <svg class="icon i-top" aria-hidden="true"><use href="#i-top"></use></svg></a>
+    </div>
+  </footer>
+  <a class="icon-btn" id="up" href="#home" aria-label="Back to top" hidden><svg class="icon i-top" aria-hidden="true"><use href="#i-top"></use></svg></a>
+  <dialog id="detail" aria-labelledby="project-title">
+    <button class="icon-btn" type="button" id="dismiss" aria-label="Close project details" autofocus><svg class="icon i-close" aria-hidden="true"><use href="#i-close"></use></svg></button>
+    <div id="detail-body"></div>
+  </dialog>
+  <script src="script.js"></script>
+</body>
+</html>
